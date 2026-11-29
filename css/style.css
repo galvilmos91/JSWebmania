@@ -51,7 +51,7 @@ nav {
     height: 100%;
     background: #197278;
     color: #edddd4;
-    transform: translateX(-10rem);
+    transform: translateX(-8rem);
     padding-top: 3.8rem;
     transition: transform 350ms ease-in-out;
     }
@@ -68,4 +68,39 @@ nav a {
 
 main h1 {
     margin: 0 1rem;
+}
+
+#products {
+    display: flex;
+    text-align: center;
+}
+
+#products h2 {
+    background: #d8315b;
+    color: #fff;
+    padding: .3rem 1rem;
+    border-bottom: .3rem solid #fff  
+}
+
+#products p {
+    font-variant: small-caps;
+    font-size: 1.5rem;
+}
+
+#products img {
+    width: 75%;
+}
+
+#products a {
+    background: #197278;
+    padding: .3rem 1rem;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 680px) {
+    #products {
+        display: flex;
+    }
 }
